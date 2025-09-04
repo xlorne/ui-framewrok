@@ -1,0 +1,31 @@
+{
+  "name": "@codingapi/root",
+  "version": "0.1.0",
+  "description": "A UI Framework built with React and Typescript",
+  "keywords": [
+    "ui",
+    "framework",
+    "react",
+    "typescript"
+  ],
+  "homepage": "https://github.com/codingapi/ui-framework",
+  "bugs": {
+    "url": "https://github.com/codingapi/ui-framework/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codingapi/ui-framework.git"
+  },
+  "license": "Apache-2.0",
+  "scripts": {
+    "build:ui-framework": "pnpm run -F @codingapi/ui-framework build",
+    "dev:ui-framework": "pnpm run -F @codingapi/ui-framework-example start"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.2",
+    "typescript": "^5.6.2"
+  },
+  "dependencies": {
+    "tslib": "^2.8.1"
+  }
+}

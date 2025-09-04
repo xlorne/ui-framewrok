@@ -1,0 +1,85 @@
+{
+  "name": "@codingapi/ui-framework",
+  "version": "0.1.0",
+  "description": "A UI Framework built with React and Typescript",
+  "keywords": [
+    "ui",
+    "framework",
+    "react",
+    "typescript"
+  ],
+  "homepage": "https://github.com/codingapi/ui-framework",
+  "bugs": {
+    "url": "https://github.com/codingapi/ui-framework/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codingapi/ui-framework.git"
+  },
+  "main": "dist/index.js",
+  "module": "dist/index.es.js",
+  "browser": {
+    "util": false
+  },
+  "license": "Apache-2.0",
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "axios": "^1.9.0",
+    "base64-js": "^1.5.1",
+    "classnames": "^2.5.1",
+    "jszip": "^3.10.1",
+    "lodash": "^4.17.21",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "npm run clean && rollup -c",
+    "push": "npm run build && npm run publish --access public",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@rollup/plugin-alias": "^5.1.1",
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "rollup": "^4.50.0",
+    "rollup-plugin-delete": "^3.0.1",
+    "rollup-plugin-peer-deps-external": "^2.2.4",
+    "rollup-plugin-postcss": "^4.0.2",
+    "rollup-plugin-typescript2": "^0.36.0",
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@types/jest": "^29.5.14",
+    "babel-jest": "^29.7.0",
+    "identity-obj-proxy": "^3.0.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "postcss": "^8.4.32",
+    "sass": "^1.89.2",
+    "ts-jest": "^29.3.2"
+  }
+}
